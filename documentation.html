@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TikTok to YouTube Uploader Documentation</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 20px;
+            color: #333;
+        }
+        h1, h2, h3 {
+            color: #2c3e50;
+        }
+        .container {
+            background-color: #f9f9f9;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        .feature-box {
+            background-color: #fff;
+            padding: 15px;
+            margin: 10px 0;
+            border-left: 4px solid #3498db;
+            border-radius: 4px;
+        }
+        .code-block {
+            background-color: #f8f9fa;
+            padding: 15px;
+            border-radius: 4px;
+            font-family: monospace;
+            overflow-x: auto;
+        }
+        .warning {
+            background-color: #fff3cd;
+            border-left: 4px solid #ffc107;
+            padding: 15px;
+            margin: 10px 0;
+        }
+        .success {
+            background-color: #d4edda;
+            border-left: 4px solid #28a745;
+            padding: 15px;
+            margin: 10px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>TikTok to YouTube Uploader Documentation</h1>
+        
+        <h2>Overview</h2>
+        <p>This script automates the process of downloading TikTok videos and uploading them to YouTube. It includes features for managing upload limits, handling copyright issues, and optimizing content for monetization.</p>
+
+        <h2>Key Features</h2>
+        <div class="feature-box">
+            <h3>1. Video Download</h3>
+            <ul>
+                <li>Downloads videos from TikTok profiles</li>
+                <li>Supports multiple video formats</li>
+                <li>Handles video metadata</li>
+                <li>Automatic cleanup after upload</li>
+            </ul>
+        </div>
+
+        <div class="feature-box">
+            <h3>2. YouTube Upload</h3>
+            <ul>
+                <li>Automatic YouTube authentication</li>
+                <li>Smart upload limit management</li>
+                <li>Monetization-friendly content generation</li>
+                <li>Automatic retry for failed uploads</li>
+            </ul>
+        </div>
+
+        <div class="feature-box">
+            <h3>3. Content Optimization</h3>
+            <ul>
+                <li>Copyright-free titles and descriptions</li>
+                <li>Engaging content formatting</li>
+                <li>Optimized hashtags and tags</li>
+                <li>Shorts-specific formatting</li>
+            </ul>
+        </div>
+
+        <h2>Setup Requirements</h2>
+        <div class="warning">
+            <h3>Required Files:</h3>
+            <ul>
+                <li><code>credentials.json</code> - YouTube API credentials</li>
+                <li><code>scraper.py</code> - Main script file</li>
+            </ul>
+        </div>
+
+        <h2>How to Use</h2>
+        <div class="feature-box">
+            <h3>1. Initial Setup</h3>
+            <ol>
+                <li>Install required Python packages</li>
+                <li>Set up YouTube API credentials</li>
+                <li>Place credentials.json in the script directory</li>
+            </ol>
+        </div>
+
+        <div class="feature-box">
+            <h3>2. Running the Script</h3>
+            <div class="code-block">
+                python scraper.py
+            </div>
+            <p>The script will show a menu with options:</p>
+            <ul>
+                <li>Continue with incomplete uploads</li>
+                <li>Download new videos from same username</li>
+                <li>Download videos from different username</li>
+                <li>Check upload limits and status</li>
+            </ul>
+        </div>
+
+        <h2>Upload Management</h2>
+        <div class="feature-box">
+            <h3>Daily Limits</h3>
+            <ul>
+                <li>Automatic tracking of daily uploads</li>
+                <li>24-hour cooldown period</li>
+                <li>Pending video queue system</li>
+                <li>Automatic retry when limits reset</li>
+            </ul>
+        </div>
+
+        <h2>Content Guidelines</h2>
+        <div class="success">
+            <h3>Monetization-Friendly Features</h3>
+            <ul>
+                <li>Copyright-free titles and descriptions</li>
+                <li>Original content generation</li>
+                <li>Proper attribution and disclaimers</li>
+                <li>Fair use compliance</li>
+            </ul>
+        </div>
+
+        <h2>Troubleshooting</h2>
+        <div class="warning">
+            <h3>Common Issues</h3>
+            <ul>
+                <li>Authentication errors - Check credentials.json</li>
+                <li>Upload limits - Wait for cooldown period</li>
+                <li>Download failures - Check internet connection</li>
+                <li>Copyright issues - Check content guidelines</li>
+            </ul>
+        </div>
+
+        <h2>File Management</h2>
+        <div class="feature-box">
+            <h3>Generated Files</h3>
+            <ul>
+                <li><code>token.json</code> - YouTube authentication token</li>
+                <li><code>uploaded_videos.json</code> - Track uploaded videos</li>
+                <li><code>pending_videos.json</code> - Track pending uploads</li>
+                <li><code>daily_upload_count.json</code> - Track daily limits</li>
+            </ul>
+        </div>
+
+        <h2>Best Practices</h2>
+        <div class="success">
+            <ul>
+                <li>Regularly check upload limits</li>
+                <li>Monitor content for copyright issues</li>
+                <li>Keep credentials secure</li>
+                <li>Backup important files</li>
+                <li>Follow YouTube's terms of service</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html> 
